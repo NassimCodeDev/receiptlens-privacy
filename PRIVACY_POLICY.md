@@ -37,8 +37,9 @@ Your receipt images are never uploaded for processing.
 
 The app displays ads provided by **Google AdMob**. Ads appear only outside the scanning and review
 flow: a banner inside the History and Spending screens, an occasional full-screen ad after you
-finish saving a receipt (at most once every few saves), and an optional video you may choose to
-watch before exporting a CSV file.
+finish saving a receipt (at most once every few saves), and a short video shown before exporting a
+CSV file (if no video is available at that moment, the export goes ahead without one). Encrypted
+backups are never behind an ad.
 
 To serve, limit, measure and prevent fraud on these ads, the Google Mobile Ads SDK collects and
 shares with Google:
